@@ -1,0 +1,11 @@
+project-reasoning/
+__pycache__
+.env
+build/
+data/input/*
+data/output/*
+data/runs/*
+data/_old/*
+.venv/
+*.test
+*.out
